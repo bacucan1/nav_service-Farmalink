@@ -1,0 +1,175 @@
+{
+  "products": [
+    {
+      "id": "m001",
+      "name": "Ibuprofeno 600mg",
+      "category": "Analgésicos",
+      "subcategory": "Antiinflamatorios",
+      "description": "Analgésico y antiinflamatorio para el dolor y fiebre",
+      "tags": ["dolor", "fiebre", "inflamación", "analgésico"],
+      "price": 12.50,
+      "rating": 4.7,
+      "location": {
+        "pharmacy": "Farmacia Central",
+        "address": "Calle Principal 123",
+        "coordinates": [40.7128, -74.0060],
+        "stock": 45
+      }
+    },
+    {
+      "id": "m002",
+      "name": "Paracetamol 500mg",
+      "category": "Analgésicos",
+      "subcategory": "Antipiréticos",
+      "description": "Analgésico y antipirético para el dolor y fiebre",
+      "tags": ["dolor", "fiebre", "analgésico", "antipirético"],
+      "price": 8.75,
+      "rating": 4.5,
+      "location": {
+        "pharmacy": "Farmacia del Sol",
+        "address": "Avenida Libertad 456",
+        "coordinates": [40.7580, -73.9855],
+        "stock": 32
+      }
+    },
+    {
+      "id": "m003",
+      "name": "Amoxicilina 500mg",
+      "category": "Antibióticos",
+      "subcategory": "Penicilinas",
+      "description": "Antibiótico de amplio espectro para infecciones bacterianas",
+      "tags": ["antibiótico", "infección", "bacterias"],
+      "price": 25.99,
+      "rating": 4.8,
+      "location": {
+        "pharmacy": "Farmacia Salud",
+        "address": "Plaza Mayor 789",
+        "coordinates": [40.7489, -73.9680],
+        "stock": 18
+      }
+    },
+    {
+      "id": "m004",
+      "name": "Loratadina 10mg",
+      "category": "Antihistamínicos",
+      "subcategory": "Alergias",
+      "description": "Antihistamínico para alergias estacionales y crónicas",
+      "tags": ["alergia", "antihistamínico", "rinitis"],
+      "price": 15.25,
+      "rating": 4.6,
+      "location": {
+        "pharmacy": "Farmacia Central",
+        "address": "Calle Principal 123",
+        "coordinates": [40.7128, -74.0060],
+        "stock": 27
+      }
+    },
+    {
+      "id": "m005",
+      "name": "Omeprazol 20mg",
+      "category": "Gastrointestinal",
+      "subcategory": "Antiulcerosos",
+      "description": "Inhibidor de la bomba de protones para acidez gástrica",
+      "tags": ["acidez", "gástrico", "úlcera", "reflujo"],
+      "price": 18.90,
+      "rating": 4.7,
+      "location": {
+        "pharmacy": "Farmacia del Norte",
+        "address": "C Norte 321",
+        "coordinates": [40.7831, -73.9712],
+        "stock": 22
+      }
+    },
+    {
+      "id": "m006",
+      "name": "Salbutamol Inhalador",
+      "category": "Respiratorio",
+      "subcategory": "Broncodilatadores",
+      "description": "Broncodilatador para el asma y EPOC",
+      "tags": ["asma", "broncodilatador", "respiratorio"],
+      "price": 32.50,
+      "rating": 4.9,
+      "location": {
+        "pharmacy": "Farmacia del Sol",
+        "address": "Avenida Libertad 456",
+        "coordinates": [40.7580, -73.9855],
+        "stock": 15
+      }
+    },
+    {
+      "id": "m007",
+      "name": "Metformina 850mg",
+      "category": "Diabetes",
+      "subcategory": "Antidiabéticos",
+      "description": "Antidiabético oral para control de glucosa",
+      "tags": ["diabetes", "glucosa", "antidiabético"],
+      "price": 28.75,
+      "rating": 4.6,
+      "location": {
+        "pharmacy": "Farmacia Salud",
+        "address": "Plaza Mayor 789",
+        "coordinates": [40.7489, -73.9680],
+        "stock": 38
+      }
+    },
+    {
+      "id": "m008",
+      "name": "Enalapril 10mg",
+      "category": "Cardiovascular",
+      "subcategory": "Antihipertensivos",
+      "description": "Inhibidor ACE para hipertensión arterial",
+      "tags": ["hipertensión", "presión", "cardiovascular"],
+      "price": 22.30,
+      "rating": 4.5,
+      "location": {
+        "pharmacy": "Farmacia Central",
+        "address": "Calle Principal 123",
+        "coordinates": [40.7128, -74.0060],
+        "stock": 41
+      }
+    },
+    {
+      "id": "m009",
+      "name": "Vitamina D3 1000UI",
+      "category": "Vitaminas",
+      "subcategory": "Suplementos",
+      "description": "Suplemento vitamínico para huesos y sistema inmune",
+      "tags": ["vitamina", "suplemento", "huesos", "inmune"],
+      "price": 14.80,
+      "rating": 4.4,
+      "location": {
+        "pharmacy": "Farmacia del Norte",
+        "address": "C Norte 321",
+        "coordinates": [40.7831, -73.9712],
+        "stock": 55
+      }
+    },
+    {
+      "id": "m010",
+      "name": "Cremas con Hidrocortisona 1%",
+      "category": "Dermatología",
+      "subcategory": "Corticoides",
+      "description": "Crema tópica para inflamaciones y alergias cutáneas",
+      "tags": ["piel", "crema", "alergia", "inflamación"],
+      "price": 19.95,
+      "rating": 4.3,
+      "location": {
+        "pharmacy": "Farmacia del Sol",
+        "address": "Avenida Libertad 456",
+        "coordinates": [40.7580, -73.9855],
+        "stock": 29
+      }
+    }
+  ],
+  "categories": [
+    "Analgésicos",
+    "Antibióticos",
+    "Antihistamínicos",
+    "Gastrointestinal",
+    "Respiratorio",
+    "Diabetes",
+    "Cardiovascular",
+    "Vitaminas",
+    "Dermatología"
+  ]
+}
